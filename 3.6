@@ -1,0 +1,24 @@
+name = input('введите имя: ')
+subjects_str = input('Любимые предметы: ')
+while True:
+    age_str = input('введите возраст: ')
+    try:
+        age = int(age_str)
+        break
+    except ValueError:
+        print('Ошибка! Введите число')
+subjects = subjects_str.split(' ')
+subjects = [subject.strip() for subject in subjects]
+
+stusent = {
+    'имя': name,
+    'возраст': age,
+    'любимые предметы': subjects
+}
+print('=' * 30)
+print('АНКЕТА СТУДЕНТА')
+print('=' * 30)
+print(f'Имя: {stusent['имя']}')
+print(f'Возраст: {stusent['возраст']}')
+print(f'Любимые предметы: {stusent['любимые предметы']}')
+print('=' * 30)
